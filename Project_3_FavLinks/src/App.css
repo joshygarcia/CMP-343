@@ -1,0 +1,247 @@
+:root {
+  color-scheme: light;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(245, 163, 79, 0.26), transparent 28%),
+    linear-gradient(180deg, #fffaf2 0%, #f5efe4 100%);
+  color: #1f2933;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+a {
+  color: #0f766e;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 3rem 0 4rem;
+}
+
+.hero {
+  padding: 2rem;
+  border: 1px solid rgba(31, 41, 51, 0.12);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 25px 60px rgba(31, 41, 51, 0.09);
+}
+
+.eyebrow,
+.panel-kicker,
+.stat-label {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+}
+
+.eyebrow,
+.panel-kicker {
+  margin: 0 0 0.75rem;
+  color: #b45309;
+  font-weight: 700;
+}
+
+.hero h1,
+.panel-heading h2,
+.link-card h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 0.95;
+}
+
+.hero-copy {
+  width: min(48rem, 100%);
+  margin: 1rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 160px));
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.hero-stats div,
+.panel,
+.link-card {
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(31, 41, 51, 0.1);
+  box-shadow: 0 16px 40px rgba(31, 41, 51, 0.08);
+}
+
+.hero-stats div {
+  padding: 1rem 1.1rem;
+}
+
+.stat-value {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.stat-label {
+  color: #52606d;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.panel {
+  padding: 1.5rem;
+}
+
+.panel-heading {
+  margin-bottom: 1rem;
+}
+
+.link-form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.link-form label {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.link-form input,
+.link-form textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(31, 41, 51, 0.14);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.link-form input:focus,
+.link-form textarea:focus {
+  outline: 2px solid rgba(15, 118, 110, 0.18);
+  border-color: #0f766e;
+}
+
+.form-error {
+  margin: 0.25rem 0 0;
+  color: #b42318;
+  font-weight: 700;
+}
+
+.primary-button,
+.ghost-button {
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.primary-button {
+  margin-top: 0.25rem;
+  padding: 0.9rem 1.25rem;
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 14px 30px rgba(15, 118, 110, 0.25);
+}
+
+.ghost-button {
+  padding: 0.55rem 0.95rem;
+  background: rgba(180, 83, 9, 0.08);
+  color: #9a3412;
+  font-weight: 700;
+}
+
+.primary-button:hover,
+.ghost-button:hover {
+  transform: translateY(-1px);
+}
+
+.link-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.link-card {
+  padding: 1.1rem 1.15rem;
+}
+
+.link-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.8rem;
+}
+
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.14);
+  color: #b45309;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.link-card a {
+  display: inline-block;
+  margin-top: 0.55rem;
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+}
+
+.link-card p {
+  margin: 0.75rem 0 0;
+  line-height: 1.6;
+  color: #52606d;
+}
+
+@media (max-width: 780px) {
+  .app-shell {
+    width: min(100% - 1rem, 42rem);
+    padding-top: 1rem;
+  }
+
+  .workspace,
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero,
+  .panel {
+    padding: 1.25rem;
+  }
+}
